@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceitos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Conceitos trabalho</h1>
+        <nav>
+            <ul>
+                <li><a href="#cascata">Cascata</a></li>
+                <li><a href="#especificidade">Especificidade</a></li>
+                <li><a href="#seletores">Seletores</a></li>
+                <li><a href="#pseudo-classes">Pseudo-classes</a></li>
+                <li><a href="#display">Display</a></li>
+                <li><a href="#box-model">Box Model</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+<img src="html_css.webp" alt="imagem dos simbolos do HTML e do CSS">
+
+        <section id="cascata">
+            <h2>Como funciona a regra da Cascata no CSS?</h2>
+            <p> O CSS é lido de cima para baixo, e o último declarado é o que fica no site</p>
+        </section>
+
+        <section id="especificidade">
+            <h2>O que é especificidade e qual a diferença entre a especificidade do seletor pela tag, classe e ID?</h2>
+            <p> O ID é mais forte que a classe, e a classe é mais forte que a tag pela regra da hierarquia da força  </p>
+            <h3>Hierarquia de Especificidade:</h3>
+            <ol>
+                <li><strong>Seletor por ID:</strong> É o mais específico. Ex: #meu-id</li>
+                <li><strong>Seletor por Classe:</strong> Menos específico que o ID. Ex: .minha-classe</li>
+                <li><strong>Seletor por Tag:</strong> É o menos específico de todos. Ex: h1</li>
+            </ol>
+        </section>
+
+        <section id="seletores">
+            <h2>Combinação de Seletores</h2>
+            
+            <div>
+                <h3>Espaço</h3>
+                <p>selecionar um elemento dentro do outro</p>
+            </div>
+
+            <div>
+                <h3>Filho</h3>
+                <p>Usar ">" para selecionar um elemento "filho direto" do outro</p>
+            </div>
+
+            <div>
+                <h3>Soma</h3>
+                <p>Usando "+" seleciona o elemento "irmão", que vem depois do especificado</p>
+            </div>
+        </section>
+
+        <section id="pseudo-classes">
+            <h2>Pseudo-classes</h2>
+            
+            <div>
+                <h3>:first-child e :last-child</h3>
+                <p>first-child seleciona o elemento que é o primeiro filho de seu pai. Já last-child seleciona o último.</p>
+            </div>
+
+            <div>
+                <h3>:nth-child</h3>
+                <p>Elementos por posição numerica</p>
+            </div>
+
+            <div>
+                <h3>:nth-of-type</h3>
+                <p>Funciona de forma semelhante ao :nth-child, mas considera apenas os elementos <strong>do mesmo tipo</strong>.</p>
+            </div>
+        </section>
+
+        <section id="display">
+            <h2>Display: inline vs. block</h2>
+            
+            <div>
+                <h3>Display: block</h3>
+                <ul>
+                    <li>Oculpa a linha e empurra os outros elementos.</li>
+                    <li>"div, p, h1 ate h6"</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Display: inline</h3>
+                <ul>
+                    <li>Ocupa apenas o espaço necessário para o seu conteúdo e fica um do lado do outro.</li>
+                    <li>span, a, strong, img</li>
+                </ul>
+            </div>
+        </section> 
+
+        <section id="box-model">
+            <h2>O Box Model: Margin, Padding e Border</h2>
+            <p>O Box Model é o conceito de que todo elemento HTML é uma caixa retangular. Essa caixa é composta por quatro áreas:</p>
+            
+            <ul>
+                <li><strong>Margin:</strong> Espaçamento externo empurrando outros elementos.</li>
+                <li><strong>Border:</strong> a linha que fica entre padding e margin</li>
+                <li><strong>Padding:</strong> Espaçamento interno entre os elementos</li>
+            </ul>
+
+            <h3>Box-Sizing: border-box</h3>
+            <p> Fazer com que o PADDING e a BORDER sejam calculados para dentro do elemento Mantendo a largura do WIDTH</p>
+        </section>
+    </main>
+
+</body>
+</html>
